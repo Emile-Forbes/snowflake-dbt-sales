@@ -1,0 +1,23 @@
+# dbt generated files
+target/
+logs/
+dbt_packages/
+
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+
+# Credentials and security
+profiles.yml
+.env
+.env.*
+*.pem
+*.p8
+*.key
+
+# VS Code
+.vscode/
+
+# Windows files
+Thumbs.db

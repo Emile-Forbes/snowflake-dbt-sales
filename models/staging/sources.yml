@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw_sales
+    database: SALES_DB
+    schema: BRONZE
+    tables:
+      - name: customers
+      - name: orders
